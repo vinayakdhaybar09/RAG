@@ -1,0 +1,26 @@
+langchain
+langchain-core
+langchain-community
+langchain_text_splitters
+
+# LLM Providers
+
+
+langchain-mistralai
+
+# Vector Database
+
+chromadb
+
+# Document Loaders dependencies
+
+pypdf
+beautifulsoup4
+
+# Environment Variables
+
+python-dotenv
+
+# UI (optional)
+
+streamlit
